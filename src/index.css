@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f4f7fb;
+  background: #080b12;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --page: #080b12;
+  --surface: #111722;
+  --surface-raised: #171f2d;
+  --text: #f4f7fb;
+  --muted: #9aa8bb;
+  --line: rgba(192, 210, 235, 0.12);
+  --accent: #ff4d8d;
+  --accent-bright: #ff7b55;
+  --cool: #55d6d2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(26, 93, 113, 0.17), transparent 34rem),
+    radial-gradient(ellipse at 95% 26%, rgba(126, 40, 85, 0.12), transparent 30rem),
+    var(--page);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px);
+  background-size: 100% 5px;
+  content: '';
+  pointer-events: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cool);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #081014;
+  background: var(--cool);
+}
+
+/* Navigation */
+body #root nav {
+  height: 76px !important;
+  padding-inline: max(5%, calc((100% - 1440px) / 2)) !important;
+  background: rgba(8, 11, 18, 0.78) !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.14);
+}
+
+body #root nav > a:first-child {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 1.3rem !important;
+  letter-spacing: 2.4px !important;
+  background: linear-gradient(100deg, #fff 5%, var(--cool) 58%, var(--accent)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+body #root nav > div {
+  gap: 8px !important;
+}
+
+body #root nav > div a {
+  padding: 9px 16px !important;
+  border: 1px solid transparent;
+  border-radius: 999px !important;
+  color: #bbc6d5 !important;
+  font-size: 0.85rem !important;
+}
+
+body #root nav > div a:hover {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+}
+
+body #root nav > div a[aria-current='page'] {
+  color: white !important;
+  background: linear-gradient(110deg, rgba(255, 77, 141, 0.22), rgba(85, 214, 210, 0.14)) !important;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Home hero and section headings */
+body #root main > div > section:first-child {
+  min-height: 590px !important;
+  padding: 5rem max(5%, calc((100% - 1440px) / 2)) !important;
+}
+
+body #root main > div > section:first-child > div:nth-child(2) {
+  background:
+    linear-gradient(90deg, rgba(8, 11, 18, 0.96) 0%, rgba(8, 11, 18, 0.78) 44%, rgba(8, 11, 18, 0.12) 100%),
+    linear-gradient(0deg, var(--page) 0%, transparent 36%) !important;
+}
+
+body #root main > div > section:first-child > div:nth-child(3) > span {
+  padding: 7px 13px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px !important;
+  background: rgba(255, 77, 141, 0.88) !important;
+  box-shadow: 0 8px 28px rgba(255, 77, 141, 0.24);
+  font-size: 0.68rem !important;
+}
+
+body #root main > div > section:first-child h1,
+body #root main > div > section h2,
+body #root main > div h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  letter-spacing: -0.035em !important;
+}
+
+body #root main > div > section:first-child h1 {
+  max-width: 750px;
+  font-size: clamp(2.4rem, 5.2vw, 4.4rem) !important;
+  line-height: 1.08 !important;
+  text-wrap: balance;
+}
+
+body #root main > div > section:first-child p {
+  max-width: 590px;
+}
+
+body #root main > div > section:not(:first-child) {
+  max-width: 1540px;
+  margin-inline: auto;
+  padding: 2.6rem 5% !important;
+}
+
+body #root main > div > section:not(:first-child) h2 {
+  font-size: clamp(1.25rem, 2vw, 1.6rem) !important;
+  letter-spacing: -0.025em !important;
+}
+
+body #root main > div > section:not(:first-child) h2::before {
+  display: inline-block;
+  width: 4px;
+  height: 1.05em;
+  margin-right: 12px;
+  border-radius: 4px;
+  background: linear-gradient(var(--accent), var(--cool));
+  content: '';
+  vertical-align: -0.14em;
+}
+
+body #root main > div > section:not(:first-child) a:not(.mv-card) {
+  color: var(--cool) !important;
+}
+
+/* Buttons */
+.btn-neon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 10px !important;
+  background: linear-gradient(110deg, #ff4d8d 0%, #ea496f 48%, #ff7b55 100%) !important;
+  box-shadow: 0 10px 28px rgba(255, 77, 141, 0.24) !important;
+  color: white !important;
+  font-weight: 700 !important;
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.btn-neon:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.12) brightness(1.06);
+  box-shadow: 0 14px 32px rgba(255, 77, 141, 0.35) !important;
+}
+
+/* MV cards */
+.mv-card {
+  border: 1px solid var(--line) !important;
+  border-radius: 16px !important;
+  background: linear-gradient(145deg, rgba(25, 34, 48, 0.98), rgba(15, 21, 31, 0.98)) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.17);
+}
+
+.mv-card:hover {
+  z-index: 3;
+  transform: translateY(-12px) scale(1.025);
+  border-color: rgba(85, 214, 210, 0.42) !important;
+  box-shadow: 0 18px 38px rgba(24, 178, 181, 0.15), 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+.mv-card:active {
+  transform: translateY(-10px) scale(1.02);
+  border-color: rgba(85, 214, 210, 0.72) !important;
+  box-shadow: 0 24px 48px rgba(24, 178, 181, 0.24), 0 12px 32px rgba(0, 0, 0, 0.32) !important;
+}
+
+.mv-card:active .mv-poster {
+  transform: scale(1.1);
+}
+
+.mv-card > div:first-child {
+  border-radius: 15px 15px 0 0 !important;
+}
+
+.mv-card h3 {
+  color: #f6f8fc !important;
+  font-size: 0.96rem !important;
+}
+
+.mv-card p {
+  color: var(--muted) !important;
+}
+
+.mv-card span:not(.rank-number) {
+  border-radius: 999px !important;
+  background: rgba(85, 214, 210, 0.14) !important;
+  color: #9af4eb !important;
+}
+
+.mv-card .rank-number {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  z-index: 2;
+  place-items: center;
+  transform: translateX(-50%);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #07151b;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+  border: 2px solid rgba(226, 255, 252, 0.92);
+  border-radius: 50%;
+  background: linear-gradient(140deg, #8bfff0 0%, #55d6d2 48%, #438ff3 100%);
+  box-shadow: 0 0 0 4px rgba(85, 214, 210, 0.08), 0 7px 20px rgba(85, 214, 210, 0.38);
+  pointer-events: none;
+  user-select: none;
+}
+
+.mv-card:has(.rank-number) > div:last-child {
+  padding-bottom: 4.25rem !important;
+}
+
+/* Listing, detail, about and not-found pages */
+body #root main > div:not(:has(> section)) {
+  max-width: 1440px !important;
+}
+
+body #root main > div:not(:has(> section)) > h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem) !important;
+  letter-spacing: -0.04em !important;
+}
+
+body #root main > div:not(:has(> section)) > p {
+  color: var(--muted) !important;
+}
+
+body #root main input[type='text'] {
+  min-height: 48px;
+  border: 1px solid var(--line) !important;
+  border-radius: 11px !important;
+  background: rgba(17, 23, 34, 0.94) !important;
+  color: var(--text) !important;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+body #root main input[type='text']::placeholder {
+  color: #8795a9;
+}
+
+body #root main input[type='text']:focus {
+  border-color: rgba(85, 214, 210, 0.6) !important;
+  box-shadow: 0 0 0 4px rgba(85, 214, 210, 0.1);
+  outline: none;
+}
+
+body #root main input[type='text'] ~ div button {
+  border: 1px solid var(--line) !important;
+  border-radius: 999px !important;
+  background: var(--surface) !important;
+  color: #c3cedd !important;
+}
+
+body #root main input[type='text'] ~ div button:hover {
+  border-color: rgba(85, 214, 210, 0.5) !important;
+  color: white !important;
+}
+
+body #root main input[type='text'] ~ div button[style*='linear-gradient'] {
+  border-color: transparent !important;
+  background: linear-gradient(110deg, #ff4d8d, #ff7b55) !important;
+  color: white !important;
+}
+
+body #root main iframe {
+  display: block;
+}
+
+body #root main div[style*='aspect-ratio: 16 / 9'] {
+  border-color: var(--line) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35), 0 0 45px rgba(85, 214, 210, 0.08) !important;
+}
+
+body #root main div[style*='background-color: rgb(17, 17, 22)'] {
+  border-color: var(--line) !important;
+  border-radius: 18px !important;
+  background: linear-gradient(145deg, var(--surface-raised), var(--surface)) !important;
+}
+
+body #root main button:not(.btn-neon) {
+  border-radius: 10px !important;
+}
+
+body #root main button:not(.btn-neon):hover {
+  border-color: rgba(85, 214, 210, 0.4) !important;
+}
+
+/* Footer */
+body #root footer {
+  margin-top: 4rem !important;
+  padding: 1.8rem 5% !important;
+  border-top: 1px solid var(--line) !important;
+  background: rgba(7, 10, 16, 0.72) !important;
+  color: #8391a5 !important;
+}
+
+body #root footer strong {
+  color: var(--cool) !important;
+}
+
+@media (max-width: 720px) {
+  body #root nav {
+    height: auto !important;
+    min-height: 68px;
+    padding: 12px 5% !important;
+    gap: 12px;
+  }
+
+  body #root nav > a:first-child {
+    font-size: 1.05rem !important;
+    letter-spacing: 1.4px !important;
+  }
+
+  body #root nav > div {
+    gap: 3px !important;
+  }
+
+  body #root nav > div a {
+    padding: 8px 10px !important;
+    font-size: 0.75rem !important;
+  }
+
+  body #root main > div > section:first-child {
+    min-height: 540px !important;
+    padding: 4rem 6% !important;
+  }
+
+  body #root main > div > section:not(:first-child) {
+    padding: 2rem 6% !important;
+  }
+
+  body #root main > div > section:first-child > div:nth-child(2) {
+    background:
+      linear-gradient(90deg, rgba(8, 11, 18, 0.93), rgba(8, 11, 18, 0.5)),
+      linear-gradient(0deg, var(--page), transparent 48%) !important;
+  }
+}
+
+@media (max-width: 460px) {
+  body #root nav {
+    align-items: flex-start !important;
+    flex-direction: column;
+    gap: 8px;
+    padding-block: 12px !important;
+  }
+
+  body #root nav > div {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  body #root nav > div a {
+    padding: 7px 12px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
